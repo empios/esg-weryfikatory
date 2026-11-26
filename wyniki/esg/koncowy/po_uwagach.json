@@ -1,0 +1,496 @@
+{
+ "run": {
+  "data": "2026-11-26 13:11",
+  "bootstrap": 10000,
+  "seed": 42,
+  "uwaga": "eksploracyjne"
+ },
+ "n2b": {
+  "pary_niewsparte": 83,
+  "oceny": {
+   "N": 83,
+   "T": 21,
+   "C": 16
+  },
+  "auroc": {
+   "nli_2mil7": {
+    "ocena": 0.5615,
+    "CI95": [
+     0.472,
+     0.6538
+    ]
+   },
+   "nli_mnli_xnli": {
+    "ocena": 0.6336,
+    "CI95": [
+     0.5583,
+     0.71
+    ]
+   },
+   "nli_bge_m3": {
+    "ocena": 0.8914,
+    "CI95": [
+     0.8376,
+     0.9384
+    ]
+   },
+   "lettuce_pl": {
+    "ocena": 0.6438,
+    "CI95": [
+     0.5582,
+     0.7274
+    ]
+   },
+   "lettuce_v2": {
+    "ocena": 0.8215,
+    "CI95": [
+     0.7558,
+     0.8824
+    ]
+   },
+   "leksykalny": {
+    "ocena": 0.7955,
+    "CI95": [
+     0.7128,
+     0.8669
+    ]
+   }
+  },
+  "roznica_bge_minus_slowa": {
+   "ocena": 0.096,
+   "CI95": [
+    0.0176,
+    0.1793
+   ],
+   "CI99": [
+    -0.006,
+    0.21
+   ],
+   "udzial_losowan_ponizej_zera": 0.0089
+  }
+ },
+ "n3_wspolne": {
+  "tezy": 218,
+  "tezy_wszystkie": 395,
+  "mutanty": 420,
+  "orzeczenia": 184,
+  "odsetek_wspartych": {
+   "nli_2mil7": {
+    "ocena": 0.8786,
+    "CI95": [
+     0.8407,
+     0.913
+    ]
+   },
+   "nli_mnli_xnli": {
+    "ocena": 0.881,
+    "CI95": [
+     0.8449,
+     0.9133
+    ]
+   },
+   "nli_bge_m3": {
+    "ocena": 0.6357,
+    "CI95": [
+     0.5782,
+     0.6915
+    ]
+   },
+   "lettuce_pl": {
+    "ocena": 0.9643,
+    "CI95": [
+     0.9427,
+     0.9828
+    ]
+   },
+   "lettuce_v2": {
+    "ocena": 0.9833,
+    "CI95": [
+     0.9698,
+     0.9948
+    ]
+   }
+  },
+  "wedlug_operatora": {
+   "antonim": {
+    "nli_2mil7": [
+     36,
+     41
+    ],
+    "nli_mnli_xnli": [
+     31,
+     41
+    ],
+    "nli_bge_m3": [
+     24,
+     41
+    ],
+    "lettuce_pl": [
+     38,
+     41
+    ],
+    "lettuce_v2": [
+     41,
+     41
+    ]
+   },
+   "data": {
+    "nli_2mil7": [
+     6,
+     6
+    ],
+    "nli_mnli_xnli": [
+     6,
+     6
+    ],
+    "nli_bge_m3": [
+     5,
+     6
+    ],
+    "lettuce_pl": [
+     6,
+     6
+    ],
+    "lettuce_v2": [
+     6,
+     6
+    ]
+   },
+   "data_aktu": {
+    "nli_2mil7": [
+     58,
+     64
+    ],
+    "nli_mnli_xnli": [
+     63,
+     64
+    ],
+    "nli_bge_m3": [
+     54,
+     64
+    ],
+    "lettuce_pl": [
+     64,
+     64
+    ],
+    "lettuce_v2": [
+     63,
+     64
+    ]
+   },
+   "modalność": {
+    "nli_2mil7": [
+     26,
+     27
+    ],
+    "nli_mnli_xnli": [
+     26,
+     27
+    ],
+    "nli_bge_m3": [
+     24,
+     27
+    ],
+    "lettuce_pl": [
+     26,
+     27
+    ],
+    "lettuce_v2": [
+     27,
+     27
+    ]
+   },
+   "negacja": {
+    "nli_2mil7": [
+     85,
+     102
+    ],
+    "nli_mnli_xnli": [
+     80,
+     102
+    ],
+    "nli_bge_m3": [
+     53,
+     102
+    ],
+    "lettuce_pl": [
+     100,
+     102
+    ],
+    "lettuce_v2": [
+     102,
+     102
+    ]
+   },
+   "przepis": {
+    "nli_2mil7": [
+     111,
+     131
+    ],
+    "nli_mnli_xnli": [
+     116,
+     131
+    ],
+    "nli_bge_m3": [
+     72,
+     131
+    ],
+    "lettuce_pl": [
+     123,
+     131
+    ],
+    "lettuce_v2": [
+     126,
+     131
+    ]
+   },
+   "role": {
+    "nli_2mil7": [
+     27,
+     28
+    ],
+    "nli_mnli_xnli": [
+     28,
+     28
+    ],
+    "nli_bge_m3": [
+     20,
+     28
+    ],
+    "lettuce_pl": [
+     27,
+     28
+    ],
+    "lettuce_v2": [
+     27,
+     28
+    ]
+   },
+   "termin": {
+    "nli_2mil7": [
+     2,
+     2
+    ],
+    "nli_mnli_xnli": [
+     2,
+     2
+    ],
+    "nli_bge_m3": [
+     1,
+     2
+    ],
+    "lettuce_pl": [
+     2,
+     2
+    ],
+    "lettuce_v2": [
+     2,
+     2
+    ]
+   },
+   "zakres": {
+    "nli_2mil7": [
+     18,
+     19
+    ],
+    "nli_mnli_xnli": [
+     18,
+     19
+    ],
+    "nli_bge_m3": [
+     14,
+     19
+    ],
+    "lettuce_pl": [
+     19,
+     19
+    ],
+    "lettuce_v2": [
+     19,
+     19
+    ]
+   }
+  }
+ },
+ "n3_wlasne": {
+  "nli_2mil7": {
+   "ocena": 0.8737,
+   "n": 784
+  },
+  "nli_mnli_xnli": {
+   "ocena": 0.8771,
+   "n": 716
+  },
+  "nli_bge_m3": {
+   "ocena": 0.6757,
+   "n": 737
+  },
+  "lettuce_pl": {
+   "ocena": 0.9729,
+   "n": 663
+  },
+  "lettuce_v2": {
+   "ocena": 0.9878,
+   "n": 902
+  }
+ },
+ "n2b_obaj": {
+  "pary": 78,
+  "drugi_oceny": {
+   "N": 86,
+   "T": 31,
+   "C": 3
+  },
+  "falszywe_wsparcie": {
+   "nli_2mil7": {
+    "ocena": 0.8077,
+    "CI95": [
+     0.7143,
+     0.8923
+    ]
+   },
+   "nli_mnli_xnli": {
+    "ocena": 0.6667,
+    "CI95": [
+     0.5591,
+     0.7674
+    ]
+   },
+   "nli_bge_m3": {
+    "ocena": 0.2436,
+    "CI95": [
+     0.1494,
+     0.3387
+    ]
+   },
+   "lettuce_pl": {
+    "ocena": 0.7051,
+    "CI95": [
+     0.6,
+     0.8068
+    ]
+   },
+   "lettuce_v2": {
+    "ocena": 0.9487,
+    "CI95": [
+     0.8941,
+     0.9884
+    ]
+   }
+  },
+  "H5_roznice_CI99": {
+   "nli_2mil7": {
+    "ocena": 0.5641,
+    "CI99": [
+     0.3924,
+     0.7164
+    ]
+   },
+   "nli_mnli_xnli": {
+    "ocena": 0.4231,
+    "CI99": [
+     0.2368,
+     0.6125
+    ]
+   },
+   "lettuce_pl": {
+    "ocena": 0.4615,
+    "CI99": [
+     0.2941,
+     0.6296
+    ]
+   },
+   "lettuce_v2": {
+    "ocena": 0.7051,
+    "CI99": [
+     0.5714,
+     0.8353
+    ]
+   }
+  },
+  "auroc": {
+   "nli_2mil7": {
+    "ocena": 0.562,
+    "CI95": [
+     0.4668,
+     0.6586
+    ]
+   },
+   "nli_mnli_xnli": {
+    "ocena": 0.6361,
+    "CI95": [
+     0.5575,
+     0.7159
+    ]
+   },
+   "nli_bge_m3": {
+    "ocena": 0.9027,
+    "CI95": [
+     0.8515,
+     0.9472
+    ]
+   },
+   "lettuce_pl": {
+    "ocena": 0.6645,
+    "CI95": [
+     0.5776,
+     0.7477
+    ]
+   },
+   "lettuce_v2": {
+    "ocena": 0.8222,
+    "CI95": [
+     0.7537,
+     0.8838
+    ]
+   },
+   "leksykalny": {
+    "ocena": 0.8013,
+    "CI95": [
+     0.7146,
+     0.8743
+    ]
+   }
+  },
+  "H5_slowa_N2_minus_N2b_CI99": {
+   "ocena": 0.1338,
+   "CI99": [
+    0.0444,
+    0.2466
+   ]
+  },
+  "bge_minus_slowa": {
+   "ocena": 0.1014,
+   "CI95": [
+    0.0178,
+    0.189
+   ],
+   "CI99": [
+    -0.0071,
+    0.2239
+   ]
+  }
+ },
+ "kontrola": {
+  "H3 bge-m3 (mianownik własny)": {
+   "teraz": 0.6757,
+   "wczesniej": 0.6757,
+   "zgodne": true
+  },
+  "N2b par": {
+   "teraz": 120,
+   "wczesniej": 120,
+   "zgodne": true
+  },
+  "AUROC N2b bge-m3 (tabela 4)": {
+   "teraz": 0.891,
+   "wczesniej": 0.891,
+   "zgodne": true
+  },
+  "AUROC N2b liczenie słów (tabela 4)": {
+   "teraz": 0.795,
+   "wczesniej": 0.795,
+   "zgodne": true
+  }
+ }
+}

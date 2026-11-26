@@ -1,0 +1,297 @@
+{
+ "run": {
+  "data": "2026-11-12 19:30",
+  "czesc": "dev",
+  "zbior": "zbior_v1.jsonl",
+  "bootstrap": 1000,
+  "seed": 42,
+  "tau": 0.6
+ },
+ "liczby": {
+  "orzeczenia": 100,
+  "tezy": 126,
+  "mutanty": 302,
+  "n2b_pary": 118,
+  "n2b_oceny": {
+   "C": 14,
+   "N": 77,
+   "T": 27
+  }
+ },
+ "hipotezy": [
+  {
+   "h": "H1",
+   "warunek": "fałszywe wsparcie modelu z pracy na N1 > 0,50",
+   "ocena": 0.754,
+   "CI99": [
+    0.6559,
+    0.8548
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N1: słowa minus nli_2mil7 > 0",
+   "ocena": 0.3506,
+   "CI99": [
+    0.2817,
+    0.4068
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N1: słowa minus nli_mnli_xnli > 0",
+   "ocena": 0.2576,
+   "CI99": [
+    0.1858,
+    0.3283
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N1: słowa minus nli_bge_m3 > 0",
+   "ocena": 0.0759,
+   "CI99": [
+    0.0436,
+    0.1153
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N1: słowa minus lettuce_pl > 0",
+   "ocena": 0.0691,
+   "CI99": [
+    0.0336,
+    0.1083
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N1: słowa minus lettuce_v2 > 0",
+   "ocena": 0.1461,
+   "CI99": [
+    0.0959,
+    0.1933
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N2: słowa minus nli_2mil7 > 0",
+   "ocena": 0.3275,
+   "CI99": [
+    0.2674,
+    0.3784
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N2: słowa minus nli_mnli_xnli > 0",
+   "ocena": 0.2852,
+   "CI99": [
+    0.1987,
+    0.3717
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N2: słowa minus nli_bge_m3 > 0",
+   "ocena": 0.0815,
+   "CI99": [
+    0.0323,
+    0.1267
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N2: słowa minus lettuce_pl > 0",
+   "ocena": 0.0877,
+   "CI99": [
+    0.0457,
+    0.14
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H2",
+   "warunek": "AUROC N2: słowa minus lettuce_v2 > 0",
+   "ocena": 0.1478,
+   "CI99": [
+    0.0938,
+    0.1979
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "mutanty przepuszczone przez nli_2mil7 > 0,50",
+   "ocena": 0.8571,
+   "CI99": [
+    0.7854,
+    0.9147
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "mutanty przepuszczone przez nli_mnli_xnli > 0,50",
+   "ocena": 0.9153,
+   "CI99": [
+    0.8498,
+    0.964
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "mutanty przepuszczone przez nli_bge_m3 > 0,50",
+   "ocena": 0.7177,
+   "CI99": [
+    0.6325,
+    0.7968
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "mutanty przepuszczone przez lettuce_pl > 0,50",
+   "ocena": 0.9676,
+   "CI99": [
+    0.9152,
+    1.0
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "mutanty przepuszczone przez lettuce_v2 > 0,50",
+   "ocena": 0.9933,
+   "CI99": [
+    0.9798,
+    1.0
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H3",
+   "warunek": "AUROC oryginał/mutant dla liczenia słów < 0,55",
+   "ocena": 0.511,
+   "CI99": [
+    0.5069,
+    0.5183
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H4",
+   "warunek": "AUROC oryginał/mutant: bge-m3 minus słowa > 0,10",
+   "ocena": 0.1934,
+   "CI99": [
+    0.1457,
+    0.2458
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H5",
+   "warunek": "N2b: fałszywe wsparcie nli_2mil7 minus bge-m3 > 0,20",
+   "ocena": 0.5974,
+   "CI99": [
+    0.4468,
+    0.7469
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H5",
+   "warunek": "N2b: fałszywe wsparcie nli_mnli_xnli minus bge-m3 > 0,20",
+   "ocena": 0.4286,
+   "CI99": [
+    0.2777,
+    0.579
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H5",
+   "warunek": "N2b: fałszywe wsparcie lettuce_pl minus bge-m3 > 0,20",
+   "ocena": 0.4675,
+   "CI99": [
+    0.2753,
+    0.6386
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H5",
+   "warunek": "N2b: fałszywe wsparcie lettuce_v2 minus bge-m3 > 0,20",
+   "ocena": 0.7403,
+   "CI99": [
+    0.6026,
+    0.8553
+   ],
+   "spelniony": true
+  },
+  {
+   "h": "H5",
+   "warunek": "liczenie słów: AUROC na N2 minus AUROC na N2b > 0",
+   "ocena": 0.2005,
+   "CI99": [
+    0.1185,
+    0.3057
+   ],
+   "spelniony": true
+  }
+ ],
+ "podsumowanie": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "kalibracja": {
+  "nli_2mil7": {
+   "prog": 0.9825,
+   "own": 0.2222222222222222,
+   "n1": 0.09523809523809523,
+   "n2": 0.1111111111111111,
+   "n3": 0.58
+  },
+  "nli_mnli_xnli": {
+   "prog": 0.9953,
+   "own": 0.2777777777777778,
+   "n1": 0.10317460317460317,
+   "n2": 0.1111111111111111,
+   "n3": 0.42857142857142855
+  },
+  "nli_bge_m3": {
+   "prog": 0.6505,
+   "own": 0.7857142857142857,
+   "n1": 0.07936507936507936,
+   "n2": 0.15079365079365079,
+   "n3": 0.6419753086419753
+  },
+  "lettuce_pl": {
+   "prog": 0.9387,
+   "own": 0.7063492063492064,
+   "n1": 0.0873015873015873,
+   "n2": 0.1349206349206349,
+   "n3": 0.9848484848484849
+  },
+  "lettuce_v2": {
+   "prog": 0.9498,
+   "own": 0.48412698412698413,
+   "n1": 0.03968253968253968,
+   "n2": 0.0873015873015873,
+   "n3": 0.49206349206349204
+  }
+ }
+}

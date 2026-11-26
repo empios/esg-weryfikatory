@@ -1,0 +1,14 @@
+{
+ "data": "2026-11-12 19:31",
+ "pliki": {
+  "protokol_benchmark.md": "726fdee20459fb4208578d6bb1aaed8438133ab005b9b77a8ea37d14f374cbdd",
+  "analizy/esg/przebieg_koncowy.py": "45ead642ea07021e9a5ceb98d8ae07c6334f71c36ffafc046e2293ca287ffedc",
+  "analizy/esg/mutator_v2.py": "48965c8e92523d34c1a21574266625d7f23b943bec30a223042607cda5fba9d1",
+  "analizy/esg/filtr_tez.py": "4da872acd9b9ba78d0d266e5b2982ba6b2b8d7703f72f68aaef2a04c5b74e817",
+  "analizy/esg/n2b.py": "15a8062f08570f27089bc8b1ff21da71fd8aa0231e0cbf3748754e28d57ac6c0",
+  "analizy/esg/pilot_weryfikatory.py": "40010e817331a496462f70dd885cc9f68f2473d6f37632ccd40fdf1532d5115e",
+  "analizy/esg/przelicz_esg.py": "56c590fab3226865b09cfffa08302c9146f3f2f130517fb19145f6fe12b6ed5d",
+  "analizy/esg/benchmark_v1.py": "346ee9daac6c31fc27064fcd7bcc9e8a22046d63170cc7f4585ab6e5c3576ef2",
+  "analizy/humanizacja/test_mutacyjny.py": "6f6cfa6efb9750db5c23b3333474988876a53ac0f3c519af8d01e4a633b8ac0d"
+ }
+}
