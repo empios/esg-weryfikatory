@@ -3,3 +3,8 @@ __pycache__/
 .DS_Store
 .ruff_cache/
 wyniki/**/*.json.gz.tmp
+modele/
+wyniki/esg/koncowy_z_alignscore/*.json
+!wyniki/esg/koncowy_z_alignscore/koncowy_test.json
+wyniki/esg/koncowy_z_alignscore/*.tsv
+wyniki/esg/koncowy_z_alignscore/*.jsonl

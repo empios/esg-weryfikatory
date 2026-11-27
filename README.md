@@ -2,7 +2,7 @@
 
 Dane, kod i wyniki do pracy: Paweł Włodarczyk, *Lekkie weryfikatory wsparcia twierdzeń w polskich orzeczeniach sądów administracyjnych: ocena kroku NLI w Evidence Support Graph* (wersja angielska: *Lightweight claim-support verifiers on Polish administrative court judgments: evaluating the NLI step of the Evidence Support Graph*), Politechnika Gdańska, 2026, praca w przygotowaniu.
 
-**English summary.** Data, code and results for a benchmark of five lightweight claim-support verifiers (three NLI classifiers, two LettuceDetect models) and a word-overlap baseline on 314 public judgments of Polish administrative courts (395 headnotes, JuDDGES/pl-nsa), with four tiers of negatives: a random other judgment (N1), the lexically most similar other judgment (N2), a foreign headnote on the same provision (N2b, labelled pair by pair by language models) and the headnote changed by one operator (N3). Verifier outputs are cached, so all tables can be recomputed without the models. Code: MIT; data: CC BY 4.0 (derived from JuDDGES/pl-nsa). Documentation below is in Polish.
+**English summary.** Data, code and results for a benchmark of five lightweight claim-support verifiers (three NLI classifiers, two LettuceDetect models) and a word-overlap baseline on 314 public judgments of Polish administrative courts (395 headnotes, JuDDGES/pl-nsa), with four tiers of negatives: a random other judgment (N1), the lexically most similar other judgment (N2), a foreign headnote on the same provision (N2b, labelled pair by pair by language models) and the headnote changed by one operator (N3). The Czech/English AlignScoreCS was added after the final run as an exploratory sixth verifier (no Polish MiniCheck or AlignScore exists). Verifier outputs are cached, so all tables can be recomputed without the models. Code: MIT; data: CC BY 4.0 (derived from JuDDGES/pl-nsa). Documentation below is in Polish.
 
 ## Co tu jest
 
@@ -15,6 +15,7 @@ Dane, kod i wyniki do pracy: Paweł Włodarczyk, *Lekkie weryfikatory wsparcia t
 | `eg/` | wycinek narzędzia ESG: podział uzasadnienia na fragmenty (kopia dosłowna) |
 | `dane/juddges_pl_nsa/` | `zbior_v1.jsonl` (400 orzeczeń, zbiór kalibracyjny), `zbior_test2.jsonl` (314 orzeczeń, część testowa), pula i metadane tez z JuDDGES/pl-nsa |
 | `wyniki/esg/koncowy/` | przebieg końcowy (`koncowy_test.md`), analizy po recenzji (`po_uwagach.md`, `drugi_oceniajacy.md`), oceny par, wyniki weryfikatorów |
+| `wyniki/esg/koncowy_z_alignscore/` | tabele przebiegu końcowego z AlignScoreCS jako szóstym weryfikatorem (eksploracyjne, liczone po przebiegu końcowym) |
 | `wyniki/esg/` | wyniki na zbiorze kalibracyjnym (eksploracyjne) i wyniki weryfikatorów potrzebne do progu kalibrowanego |
 
 Najważniejsze pliki z danymi części testowej:
@@ -47,6 +48,12 @@ Analizy dodane po recenzji (wspólny mianownik N3, sparowana różnica AUROC na 
 python analizy/esg/analiza_po_uwagach.py --zbior dane/juddges_pl_nsa/zbior_test2.jsonl --repo . --wyniki wyniki/esg/koncowy
 ```
 
+AlignScoreCS jako szósty weryfikator (te same tabele, osobny katalog wyników `wyniki/esg/koncowy_z_alignscore`):
+
+```bash
+python analizy/esg/alignscore_cs.py analiza
+```
+
 Zgodność oceniających i eksport plików części testowej:
 
 ```bash
@@ -57,7 +64,7 @@ python analizy/esg/drugi_oceniajacy.py zgodnosc --wyniki wyniki/esg/koncowy
 python analizy/esg/eksport_pakietu.py --zbior dane/juddges_pl_nsa/zbior_test2.jsonl --repo . --wyniki wyniki/esg/koncowy
 ```
 
-Weryfikatory od nowa (krok `licz`) wymagają też `torch` i `transformers` oraz modeli z Hugging Face w rewizjach z tabeli 2 pracy; ścieżki podaje się jako `--nli nli_bge_m3=<folder modelu>` i `--lettuce lettuce_pl=<folder modelu>`. Ocena drugim oceniającym (`drugi_oceniajacy.py ocen`) wymaga lokalnego serwera zgodnego z API OpenAI z modelem `speakleash/Bielik-11B-v3.1-Instruct-MLX-8bit` (rewizja `34766f39f435`).
+Weryfikatory od nowa (krok `licz`) wymagają też `torch` i `transformers` oraz modeli z Hugging Face w rewizjach z tabeli 2 pracy; ścieżki podaje się jako `--nli nli_bge_m3=<folder modelu>` i `--lettuce lettuce_pl=<folder modelu>`. Ocena drugim oceniającym (`drugi_oceniajacy.py ocen`) wymaga lokalnego serwera zgodnego z API OpenAI z modelem `speakleash/Bielik-11B-v3.1-Instruct-MLX-8bit` (rewizja `34766f39f435`). AlignScoreCS od nowa (`alignscore_cs.py licz`): pliki `config.json`, `pytorch_model.bin` (głowa trójklasowa) i pliki tokenizera z `krotima1/AlignScoreCS` w rewizji `4c7bc4ee24dd`, w folderze `modele/AlignScoreCS` (albo `--model <folder>`); wagi wczytuje się przez `torch.load(weights_only=True)`, bez kodu autorów modelu.
 
 Krok `buduj` celowo nie zadziała: sprawdza sumy zamrożenia, a dwa pliki są tu w wersji publicznej (niżej). Część testowa jest już zbudowana (`zbior_test2.jsonl`).
 
