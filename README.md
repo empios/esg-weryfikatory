@@ -14,7 +14,7 @@ Dane, kod i wyniki do pracy: Paweł Włodarczyk, *Lekkie weryfikatory wsparcia t
 | `analizy/humanizacja/test_mutacyjny.py` | zamrożony moduł, z którego mutator bierze listę zmian neutralnych |
 | `eg/` | wycinek narzędzia ESG: podział uzasadnienia na fragmenty (kopia dosłowna) |
 | `dane/juddges_pl_nsa/` | `zbior_v1.jsonl` (400 orzeczeń, zbiór kalibracyjny), `zbior_test2.jsonl` (314 orzeczeń, część testowa), pula i metadane tez z JuDDGES/pl-nsa |
-| `wyniki/esg/koncowy/` | przebieg końcowy (`koncowy_test.md`), analizy po recenzji (`po_uwagach.md`, `drugi_oceniajacy.md`), oceny par, wyniki weryfikatorów |
+| `wyniki/esg/koncowy/` | przebieg końcowy (`koncowy_test.md`), analizy po recenzji (`po_uwagach.md`, `drugi_oceniajacy.md`, `reguly_laczenia.md`), oceny par, wyniki weryfikatorów |
 | `wyniki/esg/koncowy_z_alignscore/` | tabele przebiegu końcowego z AlignScoreCS jako szóstym weryfikatorem (eksploracyjne, liczone po przebiegu końcowym) |
 | `wyniki/esg/` | wyniki na zbiorze kalibracyjnym (eksploracyjne) i wyniki weryfikatorów potrzebne do progu kalibrowanego |
 
@@ -46,6 +46,12 @@ Analizy dodane po recenzji (wspólny mianownik N3, sparowana różnica AUROC na 
 
 ```bash
 python analizy/esg/analiza_po_uwagach.py --zbior dane/juddges_pl_nsa/zbior_test2.jsonl --repo . --wyniki wyniki/esg/koncowy
+```
+
+Inne reguły łączenia wyników po fragmentach (tabele B3 i B4 pracy, eksploracyjne; z przedziałami ufności w `reguly_laczenia.md`):
+
+```bash
+python analizy/esg/reguly_laczenia.py --zbior dane/juddges_pl_nsa/zbior_test2.jsonl --repo . --wyniki wyniki/esg/koncowy
 ```
 
 AlignScoreCS jako szósty weryfikator (te same tabele, osobny katalog wyników `wyniki/esg/koncowy_z_alignscore`):
